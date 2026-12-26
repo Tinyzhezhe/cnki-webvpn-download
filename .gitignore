@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Downloaded / temporary literature files
+downloads/
+*.pdf
+*.caj
+!examples/*.pdf
+
+# Local outputs
+citation-list.md
+*-citation-list.md
+*.log
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
