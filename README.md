@@ -8,7 +8,7 @@
   <a href="https://github.com/Tinyzhezhe/cnki-webvpn-download/releases"><img alt="release" src="https://img.shields.io/github/v/release/Tinyzhezhe/cnki-webvpn-download?color=2563eb&label=release"></a>
   <a href="https://github.com/Tinyzhezhe/cnki-webvpn-download/actions/workflows/test.yml"><img alt="test" src="https://img.shields.io/github/actions/workflow/status/Tinyzhezhe/cnki-webvpn-download/test.yml?branch=main&label=test"></a>
   <a href="LICENSE"><img alt="license" src="https://img.shields.io/badge/license-MIT-16a34a"></a>
-  <img alt="python" src="https://img.shields.io/badge/python-3.9%2B-3776ab">
+  <img alt="python" src="https://img.shields.io/badge/python-3.10%2B-3776ab">
   <img alt="agent skills" src="https://img.shields.io/badge/Agent%20Skills-compatible-7c3aed">
   <img alt="platform" src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-64748b">
 </p>
@@ -169,7 +169,7 @@ canonical_rewrite:
 |---|---|
 | Agent Skill 格式 | 开放 Agent Skills 规范：`SKILL.md` + 可选子目录 |
 | 浏览器控制 | 任一能接管真实浏览器且复用登录态的工具（Trae 外部浏览器、WorkBuddy 浏览器操控、BrowserSkill `bsk`、其他兼容自动化通道） |
-| 离线脚本 | Python 3.9+，仅标准库，无第三方依赖 |
+| 离线脚本 | Python 3.10+，仅标准库，无第三方依赖 |
 | 操作系统 | Windows / macOS / Linux |
 
 ## 引用清单字段
