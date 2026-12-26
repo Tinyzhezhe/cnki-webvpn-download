@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 430" role="img" aria-labelledby="title desc">
+  <title id="title">cnki-webvpn-download workflow</title>
+  <desc id="desc">Two workflows: online mode reuses a logged-in CNKI session to search, download PDFs, archive files and generate a citation checklist; offline mode parses exported records into a deduplicated citation checklist.</desc>
+  <defs>
+    <style>
+      .bg { fill: #f7f9fc; }
+      .card { fill: #ffffff; stroke: #d6deea; stroke-width: 1.5; }
+      .card-blue { fill: #eef5ff; stroke: #b8d4ff; stroke-width: 1.5; }
+      .card-green { fill: #effaf3; stroke: #b3e3c5; stroke-width: 1.5; }
+      .card-amber { fill: #fff8e8; stroke: #f0d59a; stroke-width: 1.5; }
+      .lane { fill: #ffffff; stroke: #e1e7f0; stroke-width: 1.2; }
+      .title { font: 700 20px 'Segoe UI', 'Microsoft YaHei', sans-serif; fill: #16233a; }
+      .sub { font: 13px 'Segoe UI', 'Microsoft YaHei', sans-serif; fill: #5d6b82; }
+      .label { font: 600 13px 'Segoe UI', 'Microsoft YaHei', sans-serif; fill: #213047; }
+      .small { font: 11.5px 'Segoe UI', 'Microsoft YaHei', sans-serif; fill: #64748b; }
+      .tag { font: 700 11px 'Segoe UI', 'Microsoft YaHei', sans-serif; letter-spacing: .3px; }
+      .arrow { stroke: #8ea0b8; stroke-width: 2; fill: none; marker-end: url(#arrowhead); }
+      .arrow-dash { stroke: #8ea0b8; stroke-width: 2; fill: none; stroke-dasharray: 6 5; marker-end: url(#arrowhead); }
+    </style>
+    <marker id="arrowhead" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8ea0b8"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" width="1040" height="430" rx="16"/>
+  <text class="title" x="36" y="46">cnki-webvpn-download</text>
+  <text class="sub" x="36" y="68">Reuse an authorized browser session for CNKI · or parse exported records offline</text>
+
+  <!-- Online lane -->
+  <rect class="lane" x="24" y="92" width="992" height="140" rx="12"/>
+  <rect x="42" y="106" width="92" height="24" rx="12" fill="#e8f1ff"/>
+  <text class="tag" x="58" y="122" fill="#2563eb">ONLINE</text>
+  <text class="small" x="146" y="123">模式 A · 借助已登录知网的浏览器会话</text>
+
+  <g>
+    <rect class="card-blue" x="42" y="146" width="150" height="62" rx="9"/>
+    <text class="label" x="60" y="173">Logged-in browser</text>
+    <text class="small" x="60" y="192">CNKI · WebVPN / campus</text>
+
+    <rect class="card" x="220" y="146" width="140" height="62" rx="9"/>
+    <text class="label" x="238" y="173">Search &amp; shortlist</text>
+    <text class="small" x="238" y="192">confirm titles first</text>
+
+    <rect class="card" x="388" y="146" width="140" height="62" rx="9"/>
+    <text class="label" x="406" y="173">Real click PDF</text>
+    <text class="small" x="406" y="192">no JS-simulated click</text>
+
+    <rect class="card" x="556" y="146" width="140" height="62" rx="9"/>
+    <text class="label" x="574" y="173">Archive &amp; verify</text>
+    <text class="small" x="574" y="192">%PDF · title match</text>
+
+    <rect class="card-green" x="724" y="146" width="166" height="62" rx="9"/>
+    <text class="label" x="742" y="173">Citation checklist</text>
+    <text class="small" x="742" y="192">GB/T 7714 · metadata</text>
+
+    <path class="arrow" d="M 192 177 H 212"/>
+    <path class="arrow" d="M 360 177 H 380"/>
+    <path class="arrow" d="M 528 177 H 548"/>
+    <path class="arrow" d="M 696 177 H 716"/>
+  </g>
+
+  <!-- Offline lane -->
+  <rect class="lane" x="24" y="252" width="992" height="140" rx="12"/>
+  <rect x="42" y="266" width="96" height="24" rx="12" fill="#e7f7ee"/>
+  <text class="tag" x="58" y="282" fill="#15803d">OFFLINE</text>
+  <text class="small" x="150" y="283">模式 B · 无需浏览器和知网登录</text>
+
+  <g>
+    <rect class="card-amber" x="42" y="306" width="170" height="62" rx="9"/>
+    <text class="label" x="60" y="333">Exported records</text>
+    <text class="small" x="60" y="352">RIS · EndNote · RefWorks · CSV</text>
+
+    <rect class="card" x="240" y="306" width="182" height="62" rx="9"/>
+    <text class="label" x="258" y="333">parse_cnki_exports.py</text>
+    <text class="small" x="258" y="352">stdlib only · Python 3</text>
+
+    <rect class="card" x="450" y="306" width="170" height="62" rx="9"/>
+    <text class="label" x="468" y="333">Dedupe &amp; format</text>
+    <text class="small" x="468" y="352">DOI / title + year</text>
+
+    <rect class="card-green" x="724" y="306" width="166" height="62" rx="9"/>
+    <text class="label" x="742" y="333">Citation checklist</text>
+    <text class="small" x="742" y="352">Markdown · pending flags</text>
+
+    <path class="arrow-dash" d="M 212 337 H 232"/>
+    <path class="arrow-dash" d="M 422 337 H 442"/>
+    <path class="arrow-dash" d="M 620 337 H 716"/>
+  </g>
+
+  <text class="small" x="36" y="414">Compliance: only use your own authorized access · low-frequency, one-by-one downloads · no CAPTCHA or paywall bypass.</text>
+</svg>
