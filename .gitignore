@@ -13,6 +13,7 @@ downloads/
 # Local outputs
 citation-list.md
 *-citation-list.md
+!examples/example-citation-list.md
 *.log
 
 # Editors / OS
